@@ -1,0 +1,14 @@
+:author:    Wassim HOJEIJ
+:revdate:   27 février 2015
+:revnumber: 1.0.0
+:numbered:
+:data-uri:
+:toc2:
+:icons: font
+:source-highlighter: highlightjs   
+
+
+= Pose de références dans les fiches Oasis
+
+== Objectif
+Le but de ce projet est le développement d’un outil qui permet de poser automatiquement les liens dans les fiches oasis
